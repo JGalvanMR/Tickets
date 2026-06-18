@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tickets2", "Tickets2.csproj", "{E7B7A15B-0062-4F46-A1DB-16448092A347}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E7B7A15B-0062-4F46-A1DB-16448092A347}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7B7A15B-0062-4F46-A1DB-16448092A347}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7B7A15B-0062-4F46-A1DB-16448092A347}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7B7A15B-0062-4F46-A1DB-16448092A347}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1DF358F6-8FC3-4DAB-BA2B-18B3958D66FF}
+	EndGlobalSection
+EndGlobal
