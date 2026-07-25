@@ -23,8 +23,8 @@ namespace Tickets2
     /// </summary>
     public class Procesos : IHttpHandler
     {
-        private string cadena = "Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True";
-        private string cadenaGab = "Data Source= 192.168.123.6,1433;Initial Catalog=GAB_Irapuato;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True";
+        private string cadena = "Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True";
+        private string cadenaGab = "Data Source= 192.168.123.6,1433;Initial Catalog=GAB_Irapuato;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True";
 
         public void ProcessRequest(HttpContext context)
         {
@@ -924,7 +924,7 @@ namespace Tickets2
         {
             string id = context.Request["id"];
             string per_copia = "Administrador";
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -2365,7 +2365,7 @@ namespace Tickets2
             string pass = context.Request["pass"]; 
             string depto = context.Request["depto"];
             int val = 0;
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;

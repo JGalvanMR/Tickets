@@ -31,7 +31,7 @@ namespace Tickets2
     [System.ComponentModel.ToolboxItem(false)]
     // Para permitir que se llame a este servicio web desde un script, usando ASP.NET AJAX, quite la marca de comentario de la línea siguiente. 
     [System.Web.Script.Services.ScriptService]
-    
+
     public class procesos : System.Web.Services.WebService
     {
 
@@ -47,7 +47,7 @@ namespace Tickets2
             DataTable dataTable = new DataTable();
             dataTable.Columns.Add("Id", typeof(string));
             dataTable.Columns.Add("Servicio", typeof(string));
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -92,7 +92,7 @@ namespace Tickets2
             DataTable dataTable = new DataTable();
             dataTable.Columns.Add("Id", typeof(string));
             dataTable.Columns.Add("Servicio", typeof(string));
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -147,7 +147,7 @@ namespace Tickets2
         public int ValidaUsuario(string usu, string pass, string depto)
         {
             int val = 0;
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -175,7 +175,7 @@ namespace Tickets2
             dt.Columns.Add("estimada", typeof(string));
             dt.Columns.Add("estatus", typeof(string));
 
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -196,7 +196,7 @@ namespace Tickets2
             conn.Close();
             return dt;
         }
-        
+
         [WebMethod]
         [ScriptMethod(ResponseFormat = ResponseFormat.Json)]
         public object ObtenerListadoTickets(string id, int page, int pageSize, string filtro, int tipo)
@@ -204,7 +204,7 @@ namespace Tickets2
             var lista = new List<object>();
             int total = 0;
 
-            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True"))
+            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True"))
             {
                 using (SqlCommand cmd = new SqlCommand("spTicketsConsulta", cn))
                 {
@@ -245,13 +245,13 @@ namespace Tickets2
             return new { Total = total, Data = lista };
         }
 
-        
+
         [WebMethod]
         public string GuardarTicket(string sereID, string perID, string serInc, string catS, string catC)
         {
             int fol = 0;
             string levanto = "";
-            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True"))
+            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True"))
             {
                 cn.Open();
                 using (SqlCommand cmd = new SqlCommand("SELECT MAX(ser_ID) AS Ultimo FROM Servicio", cn))
@@ -361,7 +361,7 @@ namespace Tickets2
             dt.Columns.Add("fechafin", typeof(string));
             dt.Columns.Add("duracion", typeof(string));
 
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -398,7 +398,7 @@ namespace Tickets2
             dt.Columns.Add("fechafin", typeof(string));
             dt.Columns.Add("duracion", typeof(string));
 
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -586,7 +586,7 @@ namespace Tickets2
         {
             string per_copia = "";
 
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -613,7 +613,7 @@ namespace Tickets2
         {
             string per_copia = "";
 
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -638,7 +638,7 @@ namespace Tickets2
         {
             string per_copia = "";
 
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -739,7 +739,7 @@ namespace Tickets2
         public List<UsuarioAdmin> UsuariosAdministrador(string id)
         {
             string per_copia = "Administrador";
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -789,7 +789,7 @@ namespace Tickets2
             DataTable dataTable = new DataTable();
             dataTable.Columns.Add("IdAdm", typeof(string));
             dataTable.Columns.Add("NombreAdm", typeof(string));
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -830,7 +830,7 @@ namespace Tickets2
 
             return lista;
 
-            
+
         }
 
         [WebMethod]
@@ -841,7 +841,7 @@ namespace Tickets2
             string levanto = "";
             string incidente = "";
             string perIDLev = "";
-            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True"))
+            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True"))
             {
                 cn.Open();
                 using (SqlCommand cmd = new SqlCommand("select B.per_ID_Levanto As perID, CONCAT(RTRIM(A.per_Nombre), ' ', RTRIM(A.per_ApePat), ' ', RTRIM(A.per_ApeMAt)) As Levanto, " +
@@ -866,7 +866,7 @@ namespace Tickets2
                 {
                     query = "UPDATE Servicio SET ser_FechaUltimoE = getdate(), sere_ID = 3 WHERE ser_id = '" + serID + "'";
                 }
-                
+
 
                 SqlCommand cmnd;
                 cmnd = cn.CreateCommand();
@@ -937,7 +937,7 @@ namespace Tickets2
             {
                 message.CC.Add(usuarios_copia);
             }
-            
+
             string body = BodyCorreoFinalizado(folio, reporto, incidente, atendio);
             message.Body = body;
             message.BodyEncoding = Encoding.UTF8;
@@ -1139,13 +1139,13 @@ namespace Tickets2
                     string rutaRelativa = "FotosManto/" + folio + ".png";
                     return rutaRelativa;
                 }
-                else 
+                else
                 {
                     return "no_imagen";
                 }
             }
             catch (Exception ex)
-            { 
+            {
                 return "Error: " + ex.Message;
             }
         }
@@ -1157,7 +1157,7 @@ namespace Tickets2
             string levanto = "";
             string incidente = "";
             string atiende = "";
-            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True"))
+            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True"))
             {
                 cn.Open();
                 string query = "INSERT INTO Comentarios (ser_ID, Comentario, per_ID, Tipo) " +
@@ -1213,7 +1213,7 @@ namespace Tickets2
             dataTable.Columns.Add("Comentario", typeof(string));
             dataTable.Columns.Add("Nombre", typeof(string));
             dataTable.Columns.Add("Tipo", typeof(string));
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -1374,13 +1374,13 @@ namespace Tickets2
         public int ConteoAsignadosSolicitados(int tipo, int per, string adm, int depto)
         {
             int conteo = 0;
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
             cmd = conn.CreateCommand();
-            if(adm == "Administrador")
-                cmd.CommandText = "SELECT COUNT(*) AS Total FROM Servicio A WHERE sere_ID = '" + tipo + "' AND ser_DeptoQueAtiende = '" + depto + "'"; 
+            if (adm == "Administrador")
+                cmd.CommandText = "SELECT COUNT(*) AS Total FROM Servicio A WHERE sere_ID = '" + tipo + "' AND ser_DeptoQueAtiende = '" + depto + "'";
             else
                 cmd.CommandText = "SELECT COUNT(*) AS Total FROM Servicio A WHERE sere_ID = '" + tipo + "' AND per_ID_Levanto = '" + per + "' AND ser_DeptoQueAtiende = '" + depto + "'";
             reader = cmd.ExecuteReader();
@@ -1404,7 +1404,7 @@ namespace Tickets2
             DataTable dataTable = new DataTable();
             dataTable.Columns.Add("Id", typeof(string));
             dataTable.Columns.Add("Nombre", typeof(string));
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=GAB_Irapuato;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=GAB_Irapuato;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -1449,7 +1449,7 @@ namespace Tickets2
             DataTable dataTable = new DataTable();
             dataTable.Columns.Add("Id", typeof(string));
             dataTable.Columns.Add("Nombre", typeof(string));
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=GAB_Irapuato;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=GAB_Irapuato;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -1507,7 +1507,7 @@ namespace Tickets2
             var lista = new List<object>();
             int total = 0;
 
-            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True"))
+            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True"))
             {
                 using (SqlCommand cmd = new SqlCommand("spTicketsConsultaManto", cn))
                 {
@@ -1553,7 +1553,7 @@ namespace Tickets2
         {
             int fol = 0;
             string levanto = "";
-            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True"))
+            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True"))
             {
                 cn.Open();
                 using (SqlCommand cmd = new SqlCommand("SELECT MAX(ser_ID) AS Ultimo FROM Servicio", cn))
@@ -1615,7 +1615,7 @@ namespace Tickets2
         {
             string per_copia = "";
 
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -1627,7 +1627,7 @@ namespace Tickets2
                 while (reader.Read())
                 {
                     per_copia = reader["Email"].ToString();
-                    if(reader["Copia"].ToString() != "")
+                    if (reader["Copia"].ToString() != "")
                         per_copia += "," + reader["Copia"].ToString();
                 }
             }
@@ -1718,7 +1718,7 @@ namespace Tickets2
         public List<UsuarioAdmin> UsuariosAdministradorManto(string id)
         {
             string per_copia = "Administrador";
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -1755,7 +1755,7 @@ namespace Tickets2
             DataTable dataTable = new DataTable();
             dataTable.Columns.Add("IdAdm", typeof(string));
             dataTable.Columns.Add("NombreAdm", typeof(string));
-            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=GAB_Irapuato;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True");
+            SqlConnection conn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=GAB_Irapuato;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True");
             conn.Open();
             SqlCommand cmd;
             SqlDataReader reader;
@@ -1804,7 +1804,7 @@ namespace Tickets2
             string levanto = "";
             string incidente = "";
             string perIDLev = "";
-            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True"))
+            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True"))
             {
                 cn.Open();
                 using (SqlCommand cmd = new SqlCommand("select B.per_ID_Levanto As perID, CONCAT(RTRIM(A.per_Nombre), ' ', RTRIM(A.per_ApePat), ' ', RTRIM(A.per_ApeMAt)) As Levanto, " +
@@ -1868,7 +1868,7 @@ namespace Tickets2
             message.To.Add(correos);
             if (usuarios_copia != "")
             {
-                if(usuarios_copia.Contains(","))
+                if (usuarios_copia.Contains(","))
                     message.CC.Add(usuarios_copia.Replace(",", ";"));
                 else
                     message.CC.Add(usuarios_copia);
@@ -2253,7 +2253,7 @@ namespace Tickets2
             string levanto = "";
             string incidente = "";
             string atiende = "";
-            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira1; MultipleActiveResultSets=True"))
+            using (SqlConnection cn = new SqlConnection("Data Source= 192.168.123.6,1433;Initial Catalog=Tickets2;Connect Timeout=130;User ID=sa; Password = Gabira2026$; MultipleActiveResultSets=True"))
             {
                 cn.Open();
                 string query = "INSERT INTO Comentarios (ser_ID, Comentario, per_ID, Tipo) " +
